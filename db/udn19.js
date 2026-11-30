@@ -19,4 +19,5 @@ switch(docID)
 	case "179956019" :	reg="ntc2";	woman="123162/7495151";	break;
 	case "180917719" :	reg="disaster";	break;
 	case "192643419" :	reg="thriller4";	break;
+	case "193173319" :	reg="thriller4";	break;
 }
