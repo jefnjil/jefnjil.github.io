@@ -26,4 +26,5 @@ switch(docID)
 	case "5700995251055206951" :	reg="hualien1";	break;
 	case "268254663913797851" :	reg="ntc2";	break;
 	case "7416282258411621851" :	reg="memory2";	break;
+	case "4779234010221611451" :	reg="feast2";	break;
 }

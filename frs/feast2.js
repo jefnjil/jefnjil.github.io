@@ -21,4 +21,5 @@ jnjRef('155448483','jnjdining.blogspot.com/2021/01/blog-post_18','典華會館�
 jnjRef('180308223','jnjdining.blogspot.com/2024/01/blog-post_31','典華會館繁華似錦廳');
 jnjRef('181854756','jnjdining.blogspot.com/2025/02/2024','典華會館校友會 2024');
 jnjRef('187585334','jnjdining.blogspot.com/2026/03/blog-post_23','靚點喜宴餐廳小尾牙');
+jnjRef('193247264','jnjdining.blogspot.com/2026/12/2026','校友會 2026 典華會館');
 jnjRefList += '</ul></p></td></tr></table>';

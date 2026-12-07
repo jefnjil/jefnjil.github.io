@@ -14,4 +14,5 @@ switch(docID)
 	case "180615264" :	reg="comment1";	break;
 	case "181361564" :	reg="snack3";	break;
 	case "181590764" :	reg="nantou1";	break;
+	case "193247264" :	reg="feast2";	break;
 }
