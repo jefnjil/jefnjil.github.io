@@ -9,6 +9,7 @@ jnjRef('631','jnjmvtv.blogspot.com/2024/11/x2','黑雀特工');
 jnjRef('182780625','jnjmvtv.blogspot.com/2025/06/blog-post_19','域外營救');
 jnjRef('182486559','jnjmvtv.blogspot.com/2025/05/blog-post','最後防線');
 jnjRef('191896947','jnjmvtv.blogspot.com/2026/08/blog-post','鐵拳教育');
+jnjRef('732','jnjmvtv.blogspot.com/2026/12/2','終極名單2');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('171689749','jnjmvtv.blogspot.com/2022/01/ice-road','地表最強老爸──疾凍救援');
 jnjRef('173604533','jnjmvtv.blogspot.com/2022/04/slow-horses','腐肉屋的一群慢馬');
