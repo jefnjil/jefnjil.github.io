@@ -13,4 +13,5 @@ jnjRef('588','jnjmvtv.blogspot.com/2019/05/3','剛毅島奇案3');
 jnjRef('180332516','jnjmvtv.blogspot.com/2024/02/the-ninth-gate','第九道門，鬼上門');
 jnjRef('180730040','jnjmvtv.blogspot.com/2024/06/first-omen-servant','天魔：惡之初、靈異女僕');
 jnjRef('715','jnjmvtv.blogspot.com/2026/10/7213','美國恐怖故事13');
+jnjRef('733','jnjmvtv.blogspot.com/2026/12/42','惡靈古堡：爆發夜');
 jnjRefList += '</ul></p></td></tr></table>';

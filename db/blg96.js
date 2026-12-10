@@ -19,4 +19,5 @@ switch(docID)
 	case "20024775562045496" :	reg="snack4";	break;
 	case "5143779262350196" :	reg="sf5";	break;
 	case "8993957179368725396" :	reg="buffet3";	break;
+	case "3404901965364026796" :	reg="horror1";	break;
 }

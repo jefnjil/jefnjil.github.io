@@ -1,14 +1,15 @@
 jnjRefList += '<table border=0 width=100%><tr><td valign=top><p><ul><b>延伸閱讀</b>';
 jnjRef('628','jnjmvtv.blogspot.com/2024/09/blog-post_20','長腿');
 jnjRef('650','jnjmvtv.blogspot.com/2025/06/2','異教峰');
+jnjRef('182486559','jnjmvtv.blogspot.com/2025/05/blog-post','清潔工');
 jnjRef('183681280','jnjmvtv.blogspot.com/2025/09/black-rabbit-alien-earth','黑兔');
 jnjRef('192544678','jnjmvtv.blogspot.com/2026/09/blog-post_23','耳語人');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('633','jnjmvtv.blogspot.com/2025/01/blog-post','假人殺魔');
-jnjRef('182486559','jnjmvtv.blogspot.com/2025/05/blog-post','清潔工');
 jnjRef('182780625','jnjmvtv.blogspot.com/2025/06/blog-post_19','正念殺機');
 jnjRef('182718553','jnjmvtv.blogspot.com/2025/06/patience','奧勒謀殺案');
 jnjRef('192833272','jnjmvtv.blogspot.com/2026/11/marble-hall-murders','翠鳥謀殺案');
+jnjRef('733','jnjmvtv.blogspot.com/2026/12/42','亞森羅蘋4');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('694','jnjmvtv.blogspot.com/2026/04/scarpettawar-machine','獵殺史卡佩塔');
 jnjRef('175631913','jnjmvtv.blogspot.com/2022/07/under-banner-of-heaven','天堂的旗幟下');

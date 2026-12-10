@@ -3,6 +3,7 @@ jnjRef('182129444','jnjmvtv.blogspot.com/2025/03/52','鬼城殺');
 jnjRef('182543036','jnjmvtv.blogspot.com/2025/05/blog-post_29','毒劫');
 jnjRef('666','jnjmvtv.blogspot.com/2025/10/33','復仇芭蕾');
 jnjRef('192160321','jnjmvtv.blogspot.com/2026/08/3','火遮眼');
+jnjRef('733','jnjmvtv.blogspot.com/2026/12/42','黑鴿2');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('107','jnjmvtv.blogspot.com/2023/07/assassin-club4','捍衛任務4');
 jnjRef('631','jnjmvtv.blogspot.com/2024/11/x2','黑雀特工');
