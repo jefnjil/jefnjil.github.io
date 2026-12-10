@@ -9,4 +9,5 @@ switch(docID)
 	case "91185626": 	reg="jr16";	uss="575722";	break;
 	case "182360326" :	reg="snack3";	break;
 	case "191524426" :	reg="zombie";	break;
+	case "193254626" :	reg="mv5";	break;
 }
