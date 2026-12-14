@@ -9,7 +9,7 @@ jnjRef('633','jnjmvtv.blogspot.com/2025/01/blog-post','假人殺魔');
 jnjRef('182780625','jnjmvtv.blogspot.com/2025/06/blog-post_19','正念殺機');
 jnjRef('182718553','jnjmvtv.blogspot.com/2025/06/patience','奧勒謀殺案');
 jnjRef('192833272','jnjmvtv.blogspot.com/2026/11/marble-hall-murders','翠鳥謀殺案');
-jnjRef('733','jnjmvtv.blogspot.com/2026/12/42','亞森羅蘋4');
+jnjRef('193265598','jnjmvtv.blogspot.com/2026/12/42','亞森羅蘋4');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('694','jnjmvtv.blogspot.com/2026/04/scarpettawar-machine','獵殺史卡佩塔');
 jnjRef('175631913','jnjmvtv.blogspot.com/2022/07/under-banner-of-heaven','天堂的旗幟下');
