@@ -8,6 +8,7 @@ jnjRef('187720655','jnjdining.blogspot.com/2026/03/blog-post_30','和民手作�
 jnjRef('192052735','jnjdining.blogspot.com/2026/08/blog-post','四海一家三人行');
 jnjRef('185794753','jnjdining.blogspot.com/2026/01/blog-post_27','朱記餡餅台大醫院店');
 jnjRef('188530747','jnjdining.blogspot.com/2026/05/blog-post','有麵煮私房小吃');
+jnjRef('193272754','jnjdining.blogspot.com/2026/12/blog-post','拾松辦桌小吃');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('182158779','jnjdining.blogspot.com/2025/04/blog-post','世界豆漿大王永和本店');
 jnjRef('183367452','jnjdining.blogspot.com/2025/09/blog-post','石研室爆炒石頭火鍋');

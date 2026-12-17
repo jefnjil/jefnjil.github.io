@@ -19,4 +19,5 @@ switch(docID)
 	case "184545954" :	reg="blog2";	break;
 	case "186749154" :	reg="expo2";	break;
 	case "192716054" :	reg="coding";	break;
+	case "193272754" :	reg="snack6";	break;
 }

@@ -20,4 +20,5 @@ switch(docID)
 	case "5242375668155134285" :	reg="miaoli";	break;
 	case "7924131424479155385" :	reg="news5";	break;
 	case "7565378565250186685" :	reg="ntc3";	break;
+	case "4423867271210215885" :	reg="snack6";	break;
 }
