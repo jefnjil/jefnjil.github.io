@@ -19,5 +19,5 @@ switch(docID)
 	case "182652443" :	reg="hualien1";	break;
 	case "189178943" :	reg="feast2";	break;
 	case "192627943" :	reg="changhua";	break;
-	case "193047743" :	reg="westfood1";	break;
+	case "193047743" :	reg="westfood1";	ufp="2026.12.19";	break;
 }
