@@ -1,0 +1,17 @@
+jnjRefList += '<table border=0 width=100%><tr><td valign=top><p><ul><b>延伸閱讀</b>';
+jnjRef('65528952','jnjfoorprint.blogspot.com/2016/10/blog-post_1','明池森林遊樂區');
+jnjRef('184268642','jnjfoorprint.blogspot.com/2025/11/blog-post_94','豆腐岬');
+jnjRef('187454205','jnjfoorprint.blogspot.com/2026/03/blog-post_19','五峰旗瀑布');
+jnjRefList += '</ul></p></td><td valign=top><p><ul>';
+jnjRef('112403764','jnjfoorprint.blogspot.com/2018/06/blog-post_14','礁溪‧湯圍溝');
+jnjRef('183961544','jnjfoorprint.blogspot.com/2025/10/blog-post','東澳粉鳥林秘境');
+jnjRef('184582199','jnjfoorprint.blogspot.com/2025/12/blog-post_15','奇麗灣珍奶文化館');
+jnjRef('188568585','jnjfoorprint.blogspot.com/2026/05/blog-post_14','羅東林業文化園區');
+jnjRef('184698676','jnjfoorprint.blogspot.com/2025/12/blog-post_22','虎牌米粉那個年代');
+jnjRefList += '</ul></p></td><td valign=top><p><ul>';
+jnjRef('184049381','jnjfoorprint.blogspot.com/2025/11/blog-post','煙波蘇澳四季雙泉館');
+jnjRef('184186522','jnjfoorprint.blogspot.com/2025/11/blog-post_13','烏石鼻、南方澳觀景臺');
+jnjRef('184389055','jnjfoorprint.blogspot.com/2025/12/blog-post','冬山車站 ─ 月亮什麼冬冬');
+jnjRef('188442801','jnjfoorprint.blogspot.com/2026/05/blog-post_07','龍潭湖‧亞典菓子工場');
+jnjRef('193282713','jnjfoorprint.blogspot.com/2026/12/blog-post_21','壯圍沙丘生態園區‧大福觀景台');
+jnjRefList += '</ul></p></td></tr></table>';

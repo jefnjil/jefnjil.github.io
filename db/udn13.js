@@ -18,4 +18,5 @@ switch(docID)
 	case "180768713" :	reg="history2";	break;
 	case "181950913" :	reg="buffet2";	break;
 	case "192569813" :	reg="thriller4";	break;
+	case "193282713" :	reg="yilan1";	break;
 }

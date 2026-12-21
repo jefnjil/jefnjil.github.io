@@ -16,4 +16,5 @@ switch(docID)
 	case "3469895567015489690" :	reg="music2";	break;
 	case "3783742659138536390" :	reg="lookforjob";	break;
 	case "6091433931336377190" :	reg="sf6";	break;
+	case "5040214470876160590" :	reg="yilan1";	break;
 }
