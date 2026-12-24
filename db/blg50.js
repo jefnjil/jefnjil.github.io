@@ -21,4 +21,5 @@ switch(docID)
 	case "5341038033871971750" :	reg="trump";	break;
 	case "1296036258016660550" :	reg="trump";	break;
 	case "7991018777330383550" :	reg="tpe4";	break;
+	case "1047102902279307750" :	reg="memory3";	break;
 }

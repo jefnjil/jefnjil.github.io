@@ -6,6 +6,7 @@ jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('165444598','jnjhome.blogspot.com/2021/07/blog-post','古早時國外住宿：日本');
 jnjRef('689','jnjmvtv.blogspot.com/2026/05/blog-post','紐約街頭日本市招');
 jnjRef('192616484','jnjhome.blogspot.com/2026/10/blog-post','由一封僑批說起');
+jnjRef('193293690','jnjhome.blogspot.com/2026/12/y2k','達康潮起潮落 - 我的Y2K時代');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('165822068','jnjhome.blogspot.com/2021/07/blog-post_28','古早時國外住宿：美國、夏威夷');
 jnjRef('166891129','jnjfoorprint.blogspot.com/2021/08/80-african-safari','80年代的九州自然動物園');
