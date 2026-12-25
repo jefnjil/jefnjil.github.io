@@ -19,4 +19,5 @@ switch(docID)
 	case "4302160926262736893" :	reg="copyright";	break;
 	case "2998878468732614493" :	reg="politics1";	break;
 	case "2271824872552080893" :	reg="feast2";	break;
+	case "8033572967836144893" :	reg="snack6";	break;
 }
