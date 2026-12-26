@@ -24,4 +24,5 @@ switch(docID)
 	case "1067210480170944956" :	reg="politics1";	break;
 	case "5023538190722451456" :	reg="3C1";	break;
 	case "7909509169610123456" :	reg="crime4";	break;
+	case "4461105433692699656" :	reg="news5";	break;
 }

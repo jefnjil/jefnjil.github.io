@@ -12,6 +12,7 @@ jnjRef('699','jnjtalks.blogspot.com/2026/08/blog-post_18','立法院展示踹倒
 jnjRef('700','jnjliterature.blogspot.com/2026/08/blog-post','「牛來」與「台北物語」');
 jnjRef('708','jnjtalks.blogspot.com/2026/09/blog-post_17','「離婚要到民政局領證」 ');
 jnjRef('717','jnjtalks.blogspot.com/2026/10/blog-post_22','林飛帆赴國防大學演講');
+jnjRef('737','jnjtalks.blogspot.com/2026/12/blog-post','全身包緊緊，肯定是匪諜！');
 jnjRefList += '</ul></p></td><td valign=top><p><ul>';
 jnjRef('676','jnjtalks.blogspot.com/2026/02/blog-post','挨告抄襲萊爾校長團隊反酸');
 jnjRef('678','jnjtalks.blogspot.com/2026/02/blog-post_21','花蓮燈會主燈被譏「像鹹魚」');
