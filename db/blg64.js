@@ -22,4 +22,5 @@ switch(docID)
 	case "9127363189013148464" :	reg="news3";	break;
 	case "1881006119318466764" :	reg="yilan";	ufp="2026.10.12";	break;
 	case "5889836208039002764" :	reg="news5";	break;
+	case "7006932088459148764" :	reg="buffet3";	break;
 }

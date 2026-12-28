@@ -22,4 +22,5 @@ switch(docID)
 	case "180482956" :	reg="westfood1";	break;
 	case "181854756" :	reg="feast2";	break;
 	case "183824956" :	reg="wars";	break;
+	case "193318856" :	reg="buffet3";	break;
 }
