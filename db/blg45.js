@@ -21,4 +21,5 @@ switch(docID)
 	case "1437034731596115645" :	reg="horror";	break;
 	case "4412313949055393745" :	reg="action1";	break;
 	case "3210875036909325845" :	reg="thriller4";	break;
+	case "1574490071109546145" :	reg="snack6";	break;
 }

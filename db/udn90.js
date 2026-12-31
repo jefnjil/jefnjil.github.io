@@ -28,4 +28,5 @@ switch(docID)
 	case "181061090" :	reg="taoyuan";	break;
 	case "183261790" :	reg="3C1";	break;
 	case "193293690" :	reg="memory3";	break;
+	case "193330390" :	reg="snack6";	break;
 }

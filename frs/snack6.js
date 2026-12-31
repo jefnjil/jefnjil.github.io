@@ -15,4 +15,5 @@ jnjRef('183367452','jnjdining.blogspot.com/2025/09/blog-post','石研室爆炒�
 jnjRef('188136809','jnjdining.blogspot.com/2026/04/blog-post','光復糖廠、滿妹豬腳');
 jnjRef('190260178','jnjdining.blogspot.com/2026/06/blog-post_15','宮原眼科‧鮭の大助');
 jnjRef('735','jnjdining.blogspot.com/2026/12/blog-post_25','好市多黑麥酸麵包');
+jnjRef('193330390','jnjdining.blogspot.com/2026/12/blog-post_31','金山客家小館同學會');
 jnjRefList += '</ul></p></td></tr></table>';
